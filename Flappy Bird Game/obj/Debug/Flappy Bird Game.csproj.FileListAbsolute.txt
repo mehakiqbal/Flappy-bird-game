@@ -1,0 +1,12 @@
+D:\APT work\Flappy Bird Game\Flappy Bird Game\bin\Debug\Flappy Bird Game.exe.config
+D:\APT work\Flappy Bird Game\Flappy Bird Game\bin\Debug\Flappy Bird Game.exe
+D:\APT work\Flappy Bird Game\Flappy Bird Game\bin\Debug\Flappy Bird Game.pdb
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.csproj.AssemblyReference.cache
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy_Bird_Game.Form1.resources
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy_Bird_Game.Properties.Resources.resources
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.csproj.GenerateResource.cache
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.csproj.CoreCompileInputs.cache
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.exe
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.pdb
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy Bird Game.exe.config
+D:\APT work\Flappy Bird Game\Flappy Bird Game\obj\Debug\Flappy_Bird_Game.SplashScreen.resources
